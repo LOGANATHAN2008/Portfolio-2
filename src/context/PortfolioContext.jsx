@@ -342,6 +342,34 @@ export const DEFAULT_ADMIN_SETTINGS = {
   },
 };
 
+const BUNDLED_ASSETS = import.meta.glob('../assets/**/*.{png,jpg,jpeg,webp,svg}', {
+  eager: true,
+  import: 'default',
+});
+
+function resolveBundledAssetValue(val) {
+  if (typeof val === 'string') {
+    if (val.startsWith('/src/assets/')) {
+      const key = val.replace(/^\/src\/assets\//, '../assets/');
+      if (BUNDLED_ASSETS[key]) {
+        return BUNDLED_ASSETS[key];
+      }
+    }
+    return val;
+  }
+  if (Array.isArray(val)) {
+    return val.map(resolveBundledAssetValue);
+  }
+  if (val && typeof val === 'object') {
+    const next = {};
+    for (const [k, v] of Object.entries(val)) {
+      next[k] = resolveBundledAssetValue(v);
+    }
+    return next;
+  }
+  return val;
+}
+
 function deepClone(obj) {
   if (typeof structuredClone === 'function') {
     try {
@@ -356,7 +384,7 @@ function deepClone(obj) {
 function mergeWithDefaults(defaults, saved) {
   if (!saved || typeof saved !== 'object') return deepClone(defaults);
   if (Array.isArray(defaults)) {
-    return Array.isArray(saved) ? saved : deepClone(defaults);
+    return Array.isArray(saved) ? resolveBundledAssetValue(saved) : deepClone(defaults);
   }
   const result = {};
   const keys = new Set([...Object.keys(defaults), ...Object.keys(saved)]);
@@ -375,7 +403,7 @@ function mergeWithDefaults(defaults, saved) {
     ) {
       result[key] = mergeWithDefaults(defVal, savedVal);
     } else {
-      result[key] = savedVal;
+      result[key] = resolveBundledAssetValue(savedVal);
     }
   });
   return result;
