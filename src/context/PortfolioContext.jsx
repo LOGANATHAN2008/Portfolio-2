@@ -427,6 +427,7 @@ export function PortfolioProvider({ children }) {
   const suppressBroadcastRef = useRef(false);
   const hydratedRef = useRef(false);
   const syncTimerRef = useRef(null);
+  const staticHostRef = useRef(false);
 
   useEffect(() => {
     try {
@@ -477,40 +478,11 @@ export function PortfolioProvider({ children }) {
     let cancelled = false;
     let eventSource = null;
 
-    const loadInitial = async () => {
-      try {
-        const res = await fetch('/api/portfolio-state', { cache: 'no-store' });
-        if (!cancelled && res.ok) {
-          const ct = res.headers.get('content-type') || '';
-          if (ct.includes('application/json')) {
-            const json = await res.json();
-            if (json && (json.data || json.settings)) {
-              applyRemoteSnapshot(json);
-            }
-          }
-        }
-      } catch {
-        try {
-          const staticRes = await fetch('/portfolio-config.json', { cache: 'no-store' });
-          if (!cancelled && staticRes.ok) {
-            const json = await staticRes.json();
-            if (json && (json.data || json.settings)) {
-              applyRemoteSnapshot(json);
-            }
-          }
-        } catch {
-          // LocalStorage fallback remains active
-        }
-      } finally {
-        if (!cancelled) {
-          hydratedRef.current = true;
-        }
+    const connectEventStream = () => {
+      if (cancelled || staticHostRef.current || typeof EventSource === 'undefined') {
+        if (!cancelled) setLiveSyncStatus('local');
+        return;
       }
-    };
-
-    loadInitial();
-
-    if (typeof EventSource !== 'undefined') {
       try {
         eventSource = new EventSource('/api/portfolio-stream');
         eventSource.onopen = () => {
@@ -529,11 +501,52 @@ export function PortfolioProvider({ children }) {
           if (!cancelled) setLiveSyncStatus('local');
         };
       } catch {
-        setLiveSyncStatus('local');
+        if (!cancelled) setLiveSyncStatus('local');
       }
-    } else {
-      setLiveSyncStatus('local');
-    }
+    };
+
+    const loadInitial = async () => {
+      let hasLiveApi = false;
+      try {
+        const res = await fetch('/api/portfolio-state', { cache: 'no-store' });
+        if (!cancelled && res.ok) {
+          const ct = res.headers.get('content-type') || '';
+          if (ct.includes('application/json')) {
+            hasLiveApi = true;
+            const json = await res.json();
+            if (json && (json.data || json.settings)) {
+              applyRemoteSnapshot(json);
+            }
+          }
+        }
+      } catch {
+        hasLiveApi = false;
+      }
+
+      if (!hasLiveApi && !cancelled) {
+        staticHostRef.current = true;
+        setLiveSyncStatus('local');
+        try {
+          const staticRes = await fetch('/portfolio-config.json', { cache: 'no-store' });
+          const staticCt = staticRes.headers.get('content-type') || '';
+          if (!cancelled && staticRes.ok && staticCt.includes('application/json')) {
+            const json = await staticRes.json();
+            if (json && (json.data || json.settings)) {
+              applyRemoteSnapshot(json);
+            }
+          }
+        } catch {
+          // LocalStorage fallback remains active
+        }
+      }
+
+      if (!cancelled) {
+        hydratedRef.current = true;
+        connectEventStream();
+      }
+    };
+
+    loadInitial();
 
     return () => {
       cancelled = true;
@@ -543,7 +556,7 @@ export function PortfolioProvider({ children }) {
 
   // Broadcast edits to Vite server -> saves to public/portfolio-config.json + notifies all open browsers
   const pushToServer = useCallback((nextData, nextSettings) => {
-    if (suppressBroadcastRef.current) return;
+    if (suppressBroadcastRef.current || staticHostRef.current) return;
     clearTimeout(syncTimerRef.current);
     syncTimerRef.current = setTimeout(() => {
       fetch('/api/portfolio-state', {
