@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset
+  xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+  xmlns:image="http://www.google.com/schemas/sitemap-image/1.1"
+  xmlns:video="http://www.google.com/schemas/sitemap-video/1.1"
+>
+  <url>
+    <loc>https://me.loganathanm.in/</loc>
+    <lastmod>2026-12-19</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+
+    <image:image>
+      <image:loc>https://me.loganathanm.in/media/loganathan-m-portrait.png</image:loc>
+      <image:title>Loganathan M (Loga ML) — Web Developer &amp; AI Enthusiast Portrait</image:title>
+      <image:caption>Official portrait of Loganathan M, also known as Loga ML, Loganathan AI, and Loga Bangalore — Full-Stack Web Developer and BCA student at Dayananda Sagar University, Bangalore.</image:caption>
+      <image:geo_location>Bangalore, Karnataka, India</image:geo_location>
+    </image:image>
+
+    <image:image>
+      <image:loc>https://me.loganathanm.in/media/loganathan-m-bangalore.jpg</image:loc>
+      <image:title>Loganathan M at Dayananda Sagar University, Bangalore (Loga Bangalore)</image:title>
+      <image:caption>Loganathan M (Loga ML), web developer and AI enthusiast based in Bangalore and Vellore, India.</image:caption>
+      <image:geo_location>Bangalore, Karnataka, India</image:geo_location>
+    </image:image>
+
+    <image:image>
+      <image:loc>https://me.loganathanm.in/media/loga-ml-logo.jpg</image:loc>
+      <image:title>Loga ML — Loganathan M Web Developer Official Logo</image:title>
+      <image:caption>Official Loga ML brand mark by Loganathan M (Loganathan AI).</image:caption>
+    </image:image>
+
+    <video:video>
+      <video:thumbnail_loc>https://me.loganathanm.in/media/loga-ml-logo.jpg</video:thumbnail_loc>
+      <video:title>Loga ML — Loganathan M Featured Motion Showcase Reel</video:title>
+      <video:description>Official visual motion showcase by Loganathan M (Loga ML / Loganathan AI), full-stack web developer based in Bangalore, India.</video:description>
+      <video:content_loc>https://me.loganathanm.in/media/loga-ml-reel.mp4</video:content_loc>
+      <video:duration>10</video:duration>
+      <video:publication_date>2026-01-15T00:00:00+05:30</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+  </url>
+
+  <url>
+    <loc>https://me.loganathanm.in/Loganathan-M-Resume.pdf</loc>
+    <lastmod>2026-12-19</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <url>
+    <loc>https://me.loganathanm.in/llms.txt</loc>
+    <lastmod>2026-12-19</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+</urlset>

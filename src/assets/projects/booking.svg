@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" fill="none">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="640" y2="400" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#EFF6FF" />
+      <stop offset="100%" stop-color="#DBEAFE" />
+    </linearGradient>
+  </defs>
+  <rect width="640" height="400" fill="url(#g)" />
+  <rect x="36" y="34" width="568" height="332" rx="22" fill="#FFFFFF" stroke="#BFDBFE" stroke-width="2" />
+  <rect x="36" y="34" width="568" height="46" rx="22" fill="#F5F9FF" />
+  <circle cx="66" cy="57" r="6" fill="#93C5FD" />
+  <circle cx="88" cy="57" r="6" fill="#60A5FA" />
+  <circle cx="110" cy="57" r="6" fill="#2563EB" />
+  <rect x="210" y="48" width="220" height="18" rx="9" fill="#EFF6FF" stroke="#BFDBFE" />
+  <!-- Calendar + Slot Booking UI -->
+  <rect x="64" y="104" width="278" height="234" rx="16" fill="#F5F9FF" stroke="#DBEAFE" />
+  <rect x="84" y="124" width="120" height="12" rx="6" fill="#0B1B3A" />
+  <rect x="84" y="146" width="82" height="8" rx="4" fill="#60A5FA" />
+  <g fill="#FFFFFF" stroke="#BFDBFE">
+    <rect x="84" y="174" width="44" height="38" rx="10" />
+    <rect x="138" y="174" width="44" height="38" rx="10" />
+    <rect x="192" y="174" width="44" height="38" rx="10" fill="#2563EB" stroke="#2563EB" />
+    <rect x="246" y="174" width="44" height="38" rx="10" />
+    <rect x="84" y="222" width="44" height="38" rx="10" />
+    <rect x="138" y="222" width="44" height="38" rx="10" />
+    <rect x="192" y="222" width="44" height="38" rx="10" />
+    <rect x="246" y="222" width="44" height="38" rx="10" />
+  </g>
+  <rect x="84" y="278" width="234" height="38" rx="12" fill="#EFF6FF" stroke="#93C5FD" />
+  <!-- Right summary card -->
+  <rect x="364" y="104" width="212" height="234" rx="16" fill="#FFFFFF" stroke="#BFDBFE" />
+  <rect x="384" y="126" width="94" height="22" rx="11" fill="#EFF6FF" />
+  <rect x="384" y="164" width="160" height="12" rx="6" fill="#0B1B3A" />
+  <rect x="384" y="188" width="142" height="8" rx="4" fill="#94A3B8" opacity="0.45" />
+  <rect x="384" y="206" width="120" height="8" rx="4" fill="#94A3B8" opacity="0.45" />
+  <rect x="384" y="236" width="172" height="36" rx="10" fill="#F5F9FF" stroke="#DBEAFE" />
+  <rect x="384" y="284" width="172" height="36" rx="12" fill="#2563EB" />
+</svg>

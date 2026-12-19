@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 540" fill="none">
+  <defs>
+    <linearGradient id="bg-dsu" x1="0" y1="0" x2="800" y2="540" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#071336" />
+      <stop offset="55%" stop-color="#0A1B4D" />
+      <stop offset="100%" stop-color="#133185" />
+    </linearGradient>
+    <radialGradient id="glow-dsu" cx="50%" cy="44%" r="48%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.34" />
+      <stop offset="100%" stop-color="#1D4ED8" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="gold-dsu" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FDE047" />
+      <stop offset="100%" stop-color="#F59E0B" />
+    </linearGradient>
+  </defs>
+
+  <rect width="800" height="540" rx="24" fill="url(#bg-dsu)" />
+  <rect width="800" height="540" rx="24" fill="url(#glow-dsu)" />
+  <rect x="20" y="20" width="760" height="500" rx="18" stroke="#3B82F6" stroke-opacity="0.55" stroke-width="2.5" />
+  <rect x="34" y="34" width="732" height="472" rx="12" stroke="#60A5FA" stroke-opacity="0.28" stroke-width="1.5" stroke-dasharray="6 6" />
+
+  <!-- Corner Tech Nodes -->
+  <circle cx="58" cy="58" r="4.5" fill="#38BDF8" />
+  <circle cx="742" cy="58" r="4.5" fill="#38BDF8" />
+  <circle cx="58" cy="482" r="4.5" fill="#38BDF8" />
+  <circle cx="742" cy="482" r="4.5" fill="#38BDF8" />
+
+  <!-- Centered DSU Shield & Vision AI Lens Emblem -->
+  <g transform="translate(400, 198)">
+    <!-- Shield Crest -->
+    <path d="M0 -108L84 -74V-12C84 44 48 88 0 108C-48 88 -84 44 -84 -12V-74L0 -108Z" fill="#0D2466" stroke="url(#gold-dsu)" stroke-width="4" />
+    <path d="M0 -90L66 -62V-14C66 32 37 68 0 86C-37 68 -66 32 -66 -14V-62L0 -90Z" fill="#102D7C" stroke="#38BDF8" stroke-opacity="0.55" stroke-width="1.5" />
+
+    <!-- Neural Vision AI Iris Inside Crest -->
+    <path d="M-38 -10C-22 -32 22 -32 38 -10C22 12 -22 12 -38 -10Z" fill="#06102B" stroke="#38BDF8" stroke-width="3" />
+    <circle cx="0" cy="-10" r="14" fill="#2563EB" stroke="#BAE6FD" stroke-width="2.5" />
+    <circle cx="0" cy="-10" r="5.5" fill="#FFFFFF" />
+
+    <!-- DSU Bold Monogram -->
+    <text x="0" y="42" text-anchor="middle" font-family="'Sora', system-ui, sans-serif" font-size="22" font-weight="800" letter-spacing="0.16em" fill="url(#gold-dsu)">DSU</text>
+  </g>
+
+  <!-- Official Title Block -->
+  <text x="400" y="346" text-anchor="middle" font-family="'Plus Jakarta Sans', system-ui, sans-serif" font-size="34" font-weight="800" letter-spacing="0.02em" fill="#FFFFFF">TECHFEST · VISION AI 2026</text>
+  <text x="400" y="384" text-anchor="middle" font-family="'Sora', system-ui, sans-serif" font-size="16" font-weight="600" letter-spacing="0.18em" fill="#93C5FD">DAYANANDA SAGAR UNIVERSITY</text>
+
+  <!-- Bottom Verified Pill -->
+  <rect x="235" y="422" width="330" height="42" rx="21" fill="#1D4ED8" fill-opacity="0.48" stroke="#60A5FA" stroke-width="1.5" />
+  <text x="400" y="448" text-anchor="middle" font-family="'Sora', system-ui, sans-serif" font-size="14" font-weight="700" fill="#E0F2FE">Hackathon &amp; AI Showcase · Bangalore</text>
+</svg>

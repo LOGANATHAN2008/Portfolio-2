@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" fill="none">
+  <rect width="640" height="400" fill="#DBEAFE" />
+  <rect x="36" y="34" width="568" height="332" rx="22" fill="#FFFFFF" stroke="#BFDBFE" stroke-width="2" />
+  <!-- Bilingual Flashcards -->
+  <rect x="58" y="60" width="250" height="172" rx="18" fill="#2563EB" />
+  <rect x="80" y="84" width="66" height="22" rx="11" fill="#FFFFFF" fill-opacity="0.2" />
+  <rect x="80" y="132" width="170" height="18" rx="9" fill="#FFFFFF" />
+  <rect x="80" y="164" width="120" height="10" rx="5" fill="#BFDBFE" />
+  <rect x="332" y="60" width="250" height="172" rx="18" fill="#F5F9FF" stroke="#BFDBFE" />
+  <rect x="354" y="84" width="66" height="22" rx="11" fill="#DBEAFE" />
+  <rect x="354" y="132" width="170" height="18" rx="9" fill="#0B1B3A" />
+  <rect x="354" y="164" width="120" height="10" rx="5" fill="#60A5FA" />
+  <!-- Audio Waveform Practice Bar -->
+  <rect x="58" y="254" width="524" height="88" rx="18" fill="#EFF6FF" stroke="#BFDBFE" />
+  <circle cx="104" cy="298" r="22" fill="#2563EB" />
+  <path d="M98 288L114 298L98 308V288Z" fill="#FFFFFF" />
+  <g fill="#3B82F6">
+    <rect x="150" y="286" width="8" height="24" rx="4" />
+    <rect x="170" y="274" width="8" height="48" rx="4" />
+    <rect x="190" y="282" width="8" height="32" rx="4" />
+    <rect x="210" y="268" width="8" height="60" rx="4" />
+    <rect x="230" y="280" width="8" height="36" rx="4" />
+    <rect x="250" y="274" width="8" height="48" rx="4" />
+    <rect x="270" y="288" width="8" height="20" rx="4" />
+    <rect x="290" y="272" width="8" height="52" rx="4" />
+    <rect x="310" y="284" width="8" height="28" rx="4" />
+  </g>
+  <rect x="448" y="282" width="110" height="32" rx="16" fill="#FFFFFF" stroke="#93C5FD" />
+</svg>

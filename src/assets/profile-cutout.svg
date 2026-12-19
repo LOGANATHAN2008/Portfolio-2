@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 540" fill="none">
+  <defs>
+    <linearGradient id="blazer" x1="100" y1="310" x2="360" y2="540" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#2F6BFF" />
+      <stop offset="52%" stop-color="#1D4ED8" />
+      <stop offset="100%" stop-color="#0A1B4D" />
+    </linearGradient>
+    <linearGradient id="hair" x1="170" y1="70" x2="295" y2="210" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0B1220" />
+      <stop offset="100%" stop-color="#0A1B4D" />
+    </linearGradient>
+    <linearGradient id="collar" x1="230" y1="325" x2="230" y2="455" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF" />
+      <stop offset="100%" stop-color="#EAF2FF" />
+    </linearGradient>
+    <linearGradient id="skin" x1="230" y1="120" x2="230" y2="340" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF" />
+      <stop offset="100%" stop-color="#F6F9FF" />
+    </linearGradient>
+  </defs>
+
+  <!-- Transparent background cutout portrait silhouette -->
+  <!-- Blazer / Shoulders -->
+  <path d="M56 540C68 408 134 342 230 342C326 342 392 408 404 540H56Z" fill="url(#blazer)" />
+  <path d="M150 356L205 540H118L128 386L150 356Z" fill="#0A1B4D" opacity="0.24" />
+  <path d="M310 356L255 540H342L332 386L310 356Z" fill="#0A1B4D" opacity="0.24" />
+
+  <!-- Crisp White Editorial Shirt & Lapel -->
+  <path d="M180 346L230 442L280 346C258 338 202 338 180 346Z" fill="url(#collar)" />
+  <path d="M214 388L230 462L246 388H214Z" fill="#BFD9FF" opacity="0.7" />
+  <path d="M174 348L212 456L194 456L150 364L174 348Z" fill="#EAF2FF" opacity="0.95" />
+  <path d="M286 348L248 456L266 456L310 364L286 348Z" fill="#EAF2FF" opacity="0.95" />
+
+  <!-- Neck -->
+  <rect x="202" y="274" width="56" height="78" rx="24" fill="url(#skin)" stroke="#BFD9FF" stroke-width="2" />
+
+  <!-- Ears -->
+  <rect x="148" y="198" width="20" height="40" rx="10" fill="#F6F9FF" stroke="#BFD9FF" stroke-width="2" />
+  <rect x="292" y="198" width="20" height="40" rx="10" fill="#F6F9FF" stroke="#BFD9FF" stroke-width="2" />
+
+  <!-- Head -->
+  <rect x="160" y="114" width="140" height="176" rx="68" fill="url(#skin)" stroke="#BFD9FF" stroke-width="2.5" />
+
+  <!-- Styled Hair -->
+  <path d="M156 184C156 116 192 84 236 84C286 84 308 120 304 178C284 152 256 144 224 148C196 152 174 166 156 184Z" fill="url(#hair)" />
+  <path d="M158 200C158 180 164 166 172 162V208C164 208 158 204 158 200Z" fill="url(#hair)" />
+  <path d="M302 200C302 180 296 166 288 162V208C296 208 302 204 302 200Z" fill="url(#hair)" />
+
+  <!-- Signature Blue-Rim Eyewear -->
+  <rect x="176" y="190" width="48" height="32" rx="11" fill="#EAF2FF" fill-opacity="0.72" stroke="#0A1B4D" stroke-width="3.5" />
+  <rect x="236" y="190" width="48" height="32" rx="11" fill="#EAF2FF" fill-opacity="0.72" stroke="#0A1B4D" stroke-width="3.5" />
+  <path d="M224 204H236" stroke="#0A1B4D" stroke-width="3.5" stroke-linecap="round" />
+  <path d="M188 199L200 212" stroke="#2F6BFF" stroke-width="2.2" stroke-linecap="round" opacity="0.65" />
+  <path d="M248 199L260 212" stroke="#2F6BFF" stroke-width="2.2" stroke-linecap="round" opacity="0.65" />
+
+  <!-- Eyes -->
+  <circle cx="200" cy="206" r="4" fill="#0B1220" />
+  <circle cx="260" cy="206" r="4" fill="#0B1220" />
+
+  <!-- Confident Minimalist Smile -->
+  <path d="M212 250C222 259 238 259 248 250" stroke="#1D4ED8" stroke-width="3" stroke-linecap="round" />
+
+  <!-- Lapel Monogram Pin -->
+  <rect x="278" y="416" width="54" height="24" rx="12" fill="#FFFFFF" fill-opacity="0.16" stroke="#BFD9FF" stroke-opacity="0.6" />
+  <text x="305" y="432" text-anchor="middle" font-family="monospace" font-size="11" font-weight="700" fill="#FFFFFF">ML</text>
+</svg>

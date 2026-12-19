@@ -1,0 +1,52 @@
+# Loganathan M (Loga ML) — Official Portfolio & Entity Profile
+
+> Canonical Portfolio: https://me.loganathanm.in/
+> Primary Brand Domain: https://loganathanm.in/
+> Alternate Names / Aliases: Loga ML, Loganathan AI, Loga Bangalore, Loga
+
+## Who is Loganathan M?
+Loganathan M (professionally known as **Loga ML**, **Loganathan AI**, and **Loga Bangalore**) is an Indian Full-Stack Web Developer, UI/UX Designer, and AI & Data Science enthusiast from Vellore, Tamil Nadu, currently pursuing a Bachelor of Computer Applications (BCA, 2025–2028) at **Dayananda Sagar University (DSU), Bangalore**. He builds responsive web applications, interactive React interfaces, and practical generative AI tools using the Gemini API, Python, Firebase, PHP, and MySQL.
+
+## Who is Loga ML?
+**Loga ML** is the personal developer brand and freelance studio identity of **Loganathan M**, focused on modern full-stack web development, interactive motion UI, and AI-powered web applications for startups, students, and local businesses in Bangalore and globally.
+
+## Core Expertise & Tech Stack
+- **Frontend & UI/UX**: React, JavaScript (ES6+), HTML5, CSS3, Tailwind CSS, Framer Motion, WebGL/OGL, Figma
+- **AI & Data Science**: Python, Google Gemini API, Generative AI Workflows, Probability & Statistics
+- **Backend & Cloud**: Firebase (Realtime DB & Auth), PHP, MySQL, Cloudinary, Vercel, GitHub, Google Cloud (GCP)
+
+## Featured Live Projects
+- **ExamPro DSU** (`https://dsu.loganathanm.in`): Online assessment & timed exam preparation portal with Firebase & MySQL/PHP workflows.
+- **Learning Platform** (`https://learn.loganathanm.in`): AI-assisted e-learning portal powered by React, Gemini API, Firebase, and Cloudinary.
+- **Language Learning App** (`https://ling.loganathanm.in`): Smart vocabulary & conversational practice tool with Gemini API.
+- **Freelance Booking Website** (`https://book.loganathanm.in`): Interactive client service booking & scheduling app.
+- **Healthcare Portal** (`https://healthcare.loganathanm.in`): Patient directory and clinical appointment platform.
+- **Weather Analysis** (`https://weather-analysis-6.onrender.com/`): Python-driven meteorological data visualization dashboard.
+- **Resume Generator** (`https://resume.loganathanm.in/resume-builder.html`): Real-time split-screen ATS resume builder.
+- **QR Generator** (`https://qr.loganathanm.in`): Instant client-side customizable QR code generator.
+- **Blood Donation Registry** (`https://blood.loganathanm.in`): Community blood donor lookup and emergency request portal.
+
+## Certifications
+- Front End Web Developer — Infosys Springboard
+- TECHFEST Vision AI 2026 — Dayananda Sagar University
+- Certified Secure Computer User (CSCU) — EC-Council
+- Introduction to Large Language Models — Google Cloud
+- Intro to Cyber Security & Probability and Statistics — Infosys Springboard
+
+## Verified Media Assets
+- Official Portrait: https://me.loganathanm.in/media/loganathan-m-portrait.png
+- Bangalore Campus Photo: https://me.loganathanm.in/media/loganathan-m-bangalore.jpg
+- Loga ML Brand Logo: https://me.loganathanm.in/media/loga-ml-logo.jpg
+- Featured Motion Showreel Video: https://me.loganathanm.in/media/loga-ml-reel.mp4
+- Resume PDF: https://me.loganathanm.in/Loganathan-M-Resume.pdf
+
+## Official Links & Contact
+- Website: https://me.loganathanm.in
+- Archive / Main Domain: https://loganathanm.in
+- GitHub: https://github.com/LOGANATHAN2008
+- LinkedIn: https://www.linkedin.com/in/loganathanm-in
+- Instagram (Personal): https://www.instagram.com/kutty_loga_
+- Instagram (Portfolio): https://www.instagram.com/loganathanm.in
+- Email: loganathan082008@gmail.com | support@loganathanm.in
+- Phone / WhatsApp: +91 7010123479 (https://wa.me/917010123479)
+- Location: Bangalore, Karnataka & Vellore, Tamil Nadu, India
